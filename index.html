@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Món quà 8/3 💝</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+padding:0;
+background:#ffd9ec;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:'Dancing Script',cursive;
+}
+
+.container{
+width:80%;
+max-width:900px;
+background:rgba(255,255,255,0.6);
+padding:40px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,0.1);
+}
+
+.text{
+font-family:'Dancing Script',cursive;
+font-size:30px;
+line-height:1.7;
+color:#7a1f4a;
+min-height:250px;
+}
+
+.guide{
+margin-top:25px;
+font-size:22px;
+color:#7a1f4a;
+}
+
+.guide p{
+opacity:0;
+transform:translateY(20px);
+transition:1s;
+}
+
+.show{
+opacity:1 !important;
+transform:translateY(0) !important;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="text" id="text"></div>
+
+<div class="guide">
+
+<p id="g1">
+1. Khi bấm vô link thì màn hình nhảy ra cái nào thì bấm dô màn hình 1 cái nháaa.
+</p>
+
+<p id="g2">
+2. Vì món quà mang tính chất tình cảm khá nhìu nên bé coi nhớ cẩn thận có địch sau lưnggg nháa.
+</p>
+
+<p id="g3">
+3. Cuối cùng là tui mong bé có thể chịu trách nhiệm với hành động cụa mình.  
+Bấm dô ròi thì phải thực hiện đúng những gì được viết ở trỏng nháaaa.
+</p>
+<p id="g4" onclick="nextPage()" style="cursor:pointer;">
+👉 BÍ MẬT TÌNH YEUUU 💝
+</p>
+</div>
+
+</div>
+
+<script>
+
+const message = `
+Lời nói đầu tiên cho tui, gân bò đích bự được phép chào bé thỏ 🐰 dthww nháa.
+
+Có đôi lời tui mún nói với bé thỏ trước khi vào tiết mục chính thức.
+
+Đầu tiên tui mún nói với bé thỏ rằng cảm ơn bé thỏ vì thời gian qua đã bên cạnh tuii, lo lắng, chăm sóc cho tui lúc tui bùn, lúc tui mệt, lúc tui cần nhất thì bé thỏ lun xuất hiện để an ủi tuii.
+
+Tui biết ơn bé thỏ lắmm.
+
+Nên là tui có món quà nhỏ mún tặng cho bé thỏ nhân ngày 8/3. Món quà tuy khong mang giá trị vật chất nhưng là tâm huyết cụa tui hổm rài nên tui hy vọng bé thỏ thích món quà này nháa 💝🎁.
+
+Nhưng mà trước tiên thì để tui phổ cập tí cho bé nhá:
+`;
+
+let i = 0;
+const speed = 13;
+
+function typeWriter(){
+
+if(i < message.length){
+
+document.getElementById("text").innerHTML += message.charAt(i);
+i++;
+
+setTimeout(typeWriter, speed);
+
+}else{
+
+showGuide();
+
+}
+
+}
+
+function showGuide(){
+
+setTimeout(()=>{
+
+document.getElementById("g1").classList.add("show");
+
+},500);
+
+setTimeout(()=>{
+
+document.getElementById("g2").classList.add("show");
+
+},2000);
+
+setTimeout(()=>{
+
+document.getElementById("g3").classList.add("show");
+
+},3500);
+setTimeout(()=>{
+document.getElementById("g4").classList.add("show");
+},5000);
+
+}
+
+typeWriter();
+function nextPage(){
+window.location.href="https://nnctunvtnt.github.io/8thg3cuaem/";
+}
+
+</script>
+
+
+</body>
+</html>
